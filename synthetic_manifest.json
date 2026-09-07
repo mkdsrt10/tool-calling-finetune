@@ -1,0 +1,19 @@
+{
+  "target_total": 10000,
+  "categories": {
+    "git": 1000,
+    "grep_ripgrep": 800,
+    "pytest": 700,
+    "docker": 700,
+    "kubectl": 700,
+    "npm": 700,
+    "pip": 600,
+    "filesystem": 1000,
+    "github": 800,
+    "sql": 1000,
+    "no_tool": 800,
+    "multiple_tools": 600,
+    "parallel_tools": 600
+  }
+}
+

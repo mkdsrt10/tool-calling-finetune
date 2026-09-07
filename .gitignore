@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+contamination/bfcl_fingerprints.jsonl
+data/
+data/eval/
+data/fixtures/*.db
+data/normalized/
+data/raw/
+data/splits/
+data/train/
+outputs/

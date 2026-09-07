@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "target_total": 80000,
+  "sources": [
+    {
+      "name": "xlam",
+      "dataset": "Salesforce/xlam-function-calling-60k",
+      "split": "train",
+      "target": 35158,
+      "access": "gated",
+      "adapter": "xlam"
+    },
+    {
+      "name": "gorilla_apibench",
+      "dataset": "gorilla-llm/APIBench",
+      "split": "train",
+      "target": 14842,
+      "access": "public",
+      "adapter": "gorilla_apibench"
+    },
+    {
+      "name": "bash_instruct",
+      "dataset": "Frost2o24/bash-instruct-II-55k",
+      "split": "train",
+      "target": 20000,
+      "access": "public",
+      "adapter": "bash_instruct",
+      "deduplicate_by": "variant_group"
+    },
+    {
+      "name": "developer_synthetic",
+      "target": 10000,
+      "access": "generated",
+      "adapter": "normalized"
+    }
+  ],
+  "blocked_training_sources": [
+    "BFCL",
+    "Berkeley Function Calling Leaderboard",
+    "berkeley-function-call-leaderboard"
+  ]
+}

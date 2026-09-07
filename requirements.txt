@@ -1,0 +1,8 @@
+accelerate
+datasets>=4,<5
+langfuse>=4,<5
+peft>=0.17,<0.18
+sentencepiece
+torch>=2.8
+transformers>=4.57,<5
+trl>=0.24,<0.25

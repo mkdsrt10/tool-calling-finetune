@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "dataset": {
+    "rows": 70000,
+    "sources": ["xlam", "gorilla_apibench", "bash_instruct"],
+    "synthetic_included": false,
+    "bfcl_included": false,
+    "known_gap": "No no-tool examples are present in the current training mix."
+  },
+  "metrics": [
+    "valid_call_rate",
+    "tool_name_accuracy",
+    "argument_exact_match",
+    "overall_exact_match",
+    "no_tool_accuracy",
+    "latency_ms",
+    "peak_vram_mb"
+  ],
+  "models": [
+    {"id": "Cactus-Compute/needle2", "role": "edge_baseline", "mode": "evaluate_only", "reason": "Custom cactus-needle runtime; not a drop-in Transformers SFT target."},
+    {"id": "google/functiongemma-270m-it", "role": "small_trainable_baseline", "mode": "full_finetune"},
+    {"id": "LiquidAI/LFM2-700M", "role": "sweet_spot_candidate", "mode": "full_finetune"},
+    {"id": "Qwen/Qwen3-0.6B", "role": "sweet_spot_candidate", "mode": "full_finetune"},
+    {"id": "Qwen/Qwen3-4B", "role": "quality_upper_bound", "mode": "lora"},
+    {"id": "openai/gpt-oss-20b", "role": "large_reference", "mode": "evaluate_only"},
+    {"id": "Qwen/Qwen3.8-27B", "role": "large_reference", "mode": "evaluate_only", "note": "Current official 27B checkpoint; confirm this is the intended Qwen generation."}
+  ]
+}
